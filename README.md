@@ -115,6 +115,10 @@
 
 [پلتفرم Python Coderz](https://python.coderz.ir/index.html)
 
+**قالب پروژه**
+
+[قالب پروژه دانشجویی پایتون](https://github.com/sharifpr-ir/python-student-project-template)
+
 ------
 
 ## مسیرهای شغلی
